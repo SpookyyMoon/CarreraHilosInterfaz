@@ -1,16 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
-
 <?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.example.carrerahilosinterfaz.HelloController">
-  <padding>
-    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
-  </padding>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
 
-  <Label fx:id="welcomeText"/>
-  <Button text="Hello!" onAction="#onHelloButtonClick"/>
-</VBox>
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1080.0" prefWidth="1920.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.carrerahilosinterfaz.HelloController">
+   <children>
+      <Line endX="1663.0" layoutX="257.0" layoutY="270.0" startX="-257.0" />
+      <Line endX="1653.0" layoutX="267.0" layoutY="540.0" startX="-267.0" />
+      <Line endX="1643.0" layoutX="277.0" layoutY="810.0" startX="-277.0" />
+      <ImageView fx:id="cocheUnoCarrera" layoutX="14.0" layoutY="18.0" />
+      <ImageView fx:id="cocheDosCarrera" layoutX="14.0" layoutY="283.0" />
+      <ImageView fx:id="cocheTresCarrera" layoutX="14.0" layoutY="553.0" />
+      <ImageView fx:id="cocheCuatroCarrera" layoutX="12.0" layoutY="822.0" />
+      <Button fx:id="botonInicioCarreraCarrera" layoutX="891.0" layoutY="995.0" mnemonicParsing="false" onAction="#botonInicioCarrera" prefHeight="50.0" prefWidth="139.0" text="Inicio de carrera">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Text layoutX="51.0" layoutY="247.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Coche Nº1">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="51.0" layoutY="519.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Coche Nº2">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="51.0" layoutY="791.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Coche Nº3">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="51.0" layoutY="1053.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Coche Nº4">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Text>
+      <Label fx:id="posicionPodioCocheUno" contentDisplay="CENTER" layoutX="1801.0" layoutY="69.0" prefHeight="129.0" prefWidth="95.0" textAlignment="CENTER">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+      <Label fx:id="posicionPodioCocheDos" contentDisplay="CENTER" layoutX="1801.0" layoutY="342.0" prefHeight="129.0" prefWidth="95.0" textAlignment="CENTER">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+      <Label fx:id="posicionPodioCocheTres" contentDisplay="CENTER" layoutX="1801.0" layoutY="612.0" prefHeight="129.0" prefWidth="95.0" textAlignment="CENTER">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+      <Label fx:id="posicionPodioCocheCuatro" contentDisplay="CENTER" layoutX="1801.0" layoutY="876.0" prefHeight="129.0" prefWidth="95.0" textAlignment="CENTER">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
